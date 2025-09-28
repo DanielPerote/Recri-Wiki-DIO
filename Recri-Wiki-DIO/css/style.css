@@ -18,7 +18,7 @@ a { color:blue; text-decoration: none;}
     display: grid;
     gap: 3rem;
     grid-template-areas: "sidebar main anchors";
-    grid-template-columns: minmax(0,15rem) minmax(0,2.5fr) minmax(0,15rem);
+    grid-template-columns: minmax(0,8rem) minmax(0,2.5fr) minmax(0,8rem);
     padding-left: 1rem;
     padding-right: 1rem;
 }
